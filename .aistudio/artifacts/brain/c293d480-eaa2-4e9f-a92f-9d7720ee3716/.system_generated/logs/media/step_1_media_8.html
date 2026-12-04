@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Professional CV for Rupesh Huamagain, technology enthusiast, creator of Apex, and aspiring entrepreneur."
+    />
+    <title>Rupesh Huamagain — CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --navy: #071526;
+        --navy-soft: #10243a;
+        --ink: #172438;
+        --body: #4e5d6e;
+        --muted: #718096;
+        --line: #dce5ed;
+        --pale: #f3f7fa;
+        --blue: #2583e8;
+        --green: #3fcf9a;
+        --white: #fff;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        background: #0c1726;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        padding: 28px 16px 36px;
+        color: var(--ink);
+        background:
+          radial-gradient(ellipse at 50% 0%, rgba(37, 131, 232, 0.14), transparent 48%),
+          #0c1726;
+        font-family: "DM Sans", Inter, "Segoe UI", Arial, sans-serif;
+        font-size: 10pt;
+        line-height: 1.48;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .toolbar {
+        display: flex;
+        justify-content: center;
+        margin: 0 auto 14px;
+      }
+
+      .print-button {
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: 999px;
+        padding: 10px 18px;
+        color: #f6fbff;
+        background: #162b42;
+        font: 600 13px "DM Sans", Inter, "Segoe UI", Arial, sans-serif;
+        cursor: pointer;
+        transition: background 160ms ease, transform 160ms ease;
+      }
+
+      .print-button:hover {
+        background: #203b57;
+        transform: translateY(-1px);
+      }
+
+      .print-button:focus-visible {
+        outline: 3px solid var(--green);
+        outline-offset: 3px;
+      }
+
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 auto;
+        overflow: hidden;
+        background: var(--white);
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
+      }
+
+      .masthead {
+        position: relative;
+        min-height: 51mm;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10mm;
+        padding: 10mm 12mm 9mm;
+        color: #f7fbff;
+        background:
+          radial-gradient(circle at 94% 12%, rgba(63, 207, 154, 0.16), transparent 30%),
+          linear-gradient(115deg, #071526 0%, #0d2035 72%, #102b43 100%);
+      }
+
+      .masthead::after {
+        position: absolute;
+        right: -13mm;
+        bottom: -36mm;
+        width: 82mm;
+        height: 82mm;
+        border: 1px solid rgba(120, 174, 222, 0.15);
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 11mm rgba(120, 174, 222, 0.035),
+          0 0 0 23mm rgba(120, 174, 222, 0.025);
+        content: "";
+        pointer-events: none;
+      }
+
+      .identity,
+      .masthead-note {
+        position: relative;
+        z-index: 1;
+      }
+
+      .eyebrow,
+      .section-kicker {
+        margin: 0 0 2.2mm;
+        color: var(--green);
+        font-family: "Manrope", "DM Sans", sans-serif;
+        font-size: 7.2pt;
+        font-weight: 800;
+        letter-spacing: 0.19em;
+        line-height: 1.3;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        color: #fff;
+        font-family: "Manrope", "DM Sans", sans-serif;
+        font-size: 27pt;
+        font-weight: 800;
+        letter-spacing: -0.055em;
+        line-height: 1.06;
+      }
+
+      .tagline {
+        margin: 3mm 0 0;
+        color: #c9d7e5;
+        font-size: 10.5pt;
+        font-weight: 500;
+        letter-spacing: 0.025em;
+      }
+
+      .tagline span {
+        color: var(--green);
+      }
+
+      .masthead-note {
+        min-width: 38mm;
+        padding-left: 5mm;
+        border-left: 1px solid rgba(217, 232, 246, 0.24);
+      }
+
+      .masthead-note strong {
+        display: block;
+        margin-bottom: 1.5mm;
+        color: #fff;
+        font-family: "Manrope", "DM Sans", sans-serif;
+        font-size: 9pt;
+        font-weight: 700;
+      }
+
+      .masthead-note span {
+        display: block;
+        color: #b7c8d9;
+        font-size: 8.2pt;
+        line-height: 1.5;
+      }
+
+      .content {
+        display: grid;
+        grid-template-columns: minmax(0, 1.72fr) minmax(0, 0.92fr);
+        gap: 9mm;
+        padding: 9mm 12mm 8mm;
+      }
+
+      .main-column,
+      .side-column {
+        min-width: 0;
+      }
+
+      .main-column {
+        display: flex;
+        flex-direction: column;
+        gap: 7mm;
+      }
+
+      .side-column {
+        padding-left: 7mm;
+        border-left: 1px solid var(--line);
+      }
+
+      .side-column section + section {
+        margin-top: 7mm;
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: center;
+        gap: 2.5mm;
+        margin: 0 0 3mm;
+        color: var(--ink);
+        font-family: "Manrope", "DM Sans", sans-serif;
+        font-size: 12pt;
+        font-weight: 800;
+        letter-spacing: -0.035em;
+        line-height: 1.2;
+      }
+
+      .section-heading::before {
+        width: 2.2mm;
+        height: 2.2mm;
+        flex: 0 0 auto;
+        border-radius: 50%;
+        background: var(--blue);
+        box-shadow: 0 0 0 1.2mm rgba(37, 131, 232, 0.1);
+        content: "";
+      }
+
+      .summary {
+        margin: 0;
+        color: var(--body);
+        font-size: 9.35pt;
+        line-height: 1.62;
+      }
+
+      .ventures {
+        display: flex;
+        flex-direction: column;
+        gap: 3.2mm;
+      }
+
+      .venture {
+        position: relative;
+        padding: 0 0 0 4mm;
+        border-left: 1.5px solid var(--line);
+      }
+
+      .venture::before {
+        position: absolute;
+        top: 1.2mm;
+        left: -1.05mm;
+        width: 1.5mm;
+        height: 1.5mm;
+        border-radius: 50%;
+        background: var(--green);
+        content: "";
+      }
+
+      .venture h3 {
+        margin: 0 0 0.8mm;
+        color: var(--ink);
+        font-family: "Manrope", "DM Sans", sans-serif;
+        font-size: 9.8pt;
+        font-weight: 800;
+        letter-spacing: -0.015em;
+        line-height: 1.3;
+      }
+
+      .venture h3 span {
+        margin-left: 1.2mm;
+        color: var(--blue);
+        font-size: 7.2pt;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .venture p {
+        margin: 0;
+        color: var(--body);
+        font-size: 8.6pt;
+        line-height: 1.45;
+      }
+
+      .vision {
+        padding: 4mm 4.5mm;
+        border: 1px solid #d8e8f3;
+        border-radius: 2mm;
+        background: linear-gradient(112deg, #f2f8fc, #f3fbf7);
+      }
+
+      .vision .section-kicker {
+        margin-bottom: 1.6mm;
+        color: #17835e;
+        font-size: 6.7pt;
+      }
+
+      .vision p {
+        margin: 0;
+        color: #24415a;
+        font-family: "Manrope", "DM Sans", sans-serif;
+        font-size: 9.3pt;
+        font-weight: 700;
+        line-height: 1.45;
+      }
+
+      .skill-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.7mm;
+      }
+
+      .skill {
+        display: inline-flex;
+        align-items: center;
+        min-height: 6.4mm;
+        padding: 1mm 2mm;
+        border: 1px solid #dce8f1;
+        border-radius: 1.3mm;
+        color: #29445d;
+        background: #f5f9fc;
+        font-size: 7.35pt;
+        font-weight: 600;
+        line-height: 1.25;
+      }
+
+      .education-title {
+        margin: 0 0 1.5mm;
+        color: var(--ink);
+        font-family: "Manrope", "DM Sans", sans-serif;
+        font-size: 9pt;
+        font-weight: 800;
+        line-height: 1.35;
+      }
+
+      .education-copy {
+        margin: 0;
+        color: var(--body);
+        font-size: 8.2pt;
+        line-height: 1.5;
+      }
+
+      .interest-label {
+        display: block;
+        margin: 3mm 0 1.2mm;
+        color: var(--muted);
+        font-size: 7pt;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .interests {
+        margin: 0;
+        color: #40546a;
+        font-size: 7.7pt;
+        line-height: 1.52;
+      }
+
+      .contact-list {
+        display: flex;
+        flex-direction: column;
+        gap: 3mm;
+      }
+
+      .contact-item {
+        min-width: 0;
+      }
+
+      .contact-label {
+        display: block;
+        margin-bottom: 0.4mm;
+        color: var(--muted);
+        font-size: 6.6pt;
+        font-weight: 700;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+
+      .contact-item a,
+      .contact-item span {
+        display: block;
+        color: #24415a;
+        font-size: 8pt;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+        text-decoration: none;
+      }
+
+      .contact-item a:hover {
+        color: var(--blue);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 10mm;
+        margin: 0 12mm;
+        border-top: 1px solid var(--line);
+        color: #8090a0;
+        font-size: 7pt;
+        letter-spacing: 0.025em;
+      }
+
+      .footer strong {
+        color: #4d667e;
+        font-weight: 700;
+      }
+
+      @media (max-width: 760px) {
+        body {
+          padding: 12px 8px 20px;
+        }
+
+        .page {
+          width: min(100%, 600px);
+          min-height: 0;
+        }
+
+        .masthead {
+          min-height: 0;
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 6mm;
+          padding: 9mm 8mm;
+        }
+
+        h1 {
+          font-size: clamp(24pt, 9vw, 30pt);
+        }
+
+        .masthead-note {
+          padding-left: 3mm;
+        }
+
+        .content {
+          grid-template-columns: 1fr;
+          gap: 8mm;
+          padding: 8mm;
+        }
+
+        .side-column {
+          padding: 7mm 0 0;
+          border-top: 1px solid var(--line);
+          border-left: 0;
+        }
+
+        .side-column section + section {
+          margin-top: 6mm;
+        }
+
+        .footer {
+          min-height: 10mm;
+          margin: 0 8mm;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 0;
+        }
+
+        html,
+        body {
+          width: 210mm;
+          min-height: 297mm;
+          padding: 0;
+          background: #fff;
+        }
+
+        body {
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+
+        .toolbar {
+          display: none !important;
+        }
+
+        .page {
+          width: 210mm;
+          min-height: 297mm;
+          margin: 0;
+          box-shadow: none;
+        }
+
+        .masthead {
+          min-height: 51mm;
+          align-items: center;
+          flex-direction: row;
+          gap: 10mm;
+          padding: 10mm 12mm 9mm;
+        }
+
+        .content {
+          display: grid;
+          grid-template-columns: minmax(0, 1.72fr) minmax(0, 0.92fr);
+          gap: 9mm;
+          padding: 9mm 12mm 8mm;
+        }
+
+        .main-column {
+          gap: 7mm;
+        }
+
+        .side-column {
+          padding: 0 0 0 7mm;
+          border-top: 0;
+          border-left: 1px solid var(--line);
+        }
+
+        .side-column section + section {
+          margin-top: 7mm;
+        }
+
+        .venture,
+        .vision,
+        .side-column section,
+        .main-column section {
+          break-inside: avoid;
+        }
+
+        a {
+          color: inherit;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <button class="print-button" type="button" onclick="window.print()">
+        Print or save as PDF
+      </button>
+    </div>
+
+    <article class="page" aria-label="CV of Rupesh Huamagain">
+      <header class="masthead">
+        <div class="identity">
+          <p class="eyebrow">Technology · Product · Entrepreneurship</p>
+          <h1>Rupesh Huamagain</h1>
+          <p class="tagline">Think Beyond<span>.</span> Build Bigger<span>.</span></p>
+        </div>
+        <div class="masthead-note">
+          <strong>Creator of Apex</strong>
+          <span>Technology enthusiast<br />Aspiring entrepreneur · Nepal</span>
+        </div>
+      </header>
+
+      <div class="content">
+        <main class="main-column">
+          <section aria-labelledby="profile-heading">
+            <h2 class="section-heading" id="profile-heading">Profile</h2>
+            <p class="summary">
+              I’m a technology enthusiast and aspiring entrepreneur passionate about building
+              innovative digital products, mobile applications, games, and AI-powered solutions.
+              As the creator of Apex, I’m focused on ideas that solve real-world problems and on
+              growing a technology company with lasting global impact.
+            </p>
+          </section>
+
+          <section aria-labelledby="ventures-heading">
+            <h2 class="section-heading" id="ventures-heading">Projects &amp; Ventures</h2>
+            <div class="ventures">
+              <article class="venture">
+                <h3>Apex <span>Technology company</span></h3>
+                <p>
+                  A technology company focused on building digital products, software, and
+                  AI-powered businesses.
+                </p>
+              </article>
+              <article class="venture">
+                <h3>Shadow Suspects</h3>
+                <p>A multiplayer social-deduction mobile game.</p>
+              </article>
+              <article class="venture">
+                <h3>Checkmate Swipe</h3>
+                <p>A modern chess-inspired mobile gaming experience.</p>
+              </article>
+              <article class="venture">
+                <h3>Drop Treck</h3>
+                <p>
+                  A shopping intelligence platform that tracks price drops and helps people time
+                  their purchases.
+                </p>
+              </article>
+              <article class="venture">
+                <h3>Apex OS</h3>
+                <p>
+                  A centralized company-management platform for finances, employees, projects,
+                  applications, and business analytics.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <section class="vision" aria-labelledby="vision-heading">
+            <p class="section-kicker" id="vision-heading">Personal vision</p>
+            <p>Build something meaningful. Create innovative technology. Grow Apex into a successful global technology company.</p>
+          </section>
+        </main>
+
+        <aside class="side-column" aria-label="Skills, education, and contact">
+          <section aria-labelledby="skills-heading">
+            <h2 class="section-heading" id="skills-heading">Skills &amp; Services</h2>
+            <div class="skill-list">
+              <span class="skill">AI application development</span>
+              <span class="skill">Mobile game development</span>
+              <span class="skill">Software &amp; web development</span>
+              <span class="skill">Entrepreneurship</span>
+              <span class="skill">Digital product management</span>
+              <span class="skill">E-commerce</span>
+              <span class="skill">Technology research</span>
+              <span class="skill">AI automation solutions</span>
+            </div>
+          </section>
+
+          <section aria-labelledby="education-heading">
+            <h2 class="section-heading" id="education-heading">Education</h2>
+            <p class="education-title">Undergraduate Business Studies Aspirant</p>
+            <p class="education-copy">
+              Interested in business, management, and the role of technology in building useful
+              products and companies.
+            </p>
+            <span class="interest-label">Areas of interest</span>
+            <p class="interests">
+              Business Administration · Management · Marketing · Entrepreneurship · Technology
+            </p>
+          </section>
+
+          <section aria-labelledby="contact-heading">
+            <h2 class="section-heading" id="contact-heading">Contact</h2>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:huamagainrupesh@gmail.com">huamagainrupesh@gmail.com</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Phone / WhatsApp</span>
+                <a href="https://wa.me/9779820777842">+977 9820777842</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span>Nepal</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Instagram</span>
+                <a href="https://www.instagram.com/rupesh_humagai/" target="_blank" rel="noopener noreferrer">
+                  @rupesh_humagai
+                </a>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="footer">
+        <span><strong>Rupesh Huamagain</strong> · Think Beyond. Build Bigger.</span>
+        <span>Curriculum Vitae</span>
+      </footer>
+    </article>
+  </body>
+</html>
